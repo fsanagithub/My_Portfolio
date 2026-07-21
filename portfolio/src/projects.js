@@ -6,7 +6,7 @@ const projects = [
     desc: 'A full-stack food donation platform connecting food donors with NGOs and volunteers. Features user authentication, CRUD operations for donations and requests, location-based filtering, and role-based dashboards.',
     tags: ['React', 'Node.js', 'Express.js', 'MongoDB', 'REST API'],
     live: '',
-    code: 'https://github.com/fsanagithub/sharemyfood',
+    code: 'https://github.com/fsanagithub/ShareMyFood',
   },
 
   {
@@ -22,7 +22,7 @@ const projects = [
     desc: 'A React-based clone of the Zerodha trading platform featuring a modern, responsive UI with reusable components, routing, and dashboard-style layouts inspired by the original application.',
     tags: ['React', 'JavaScript', 'Bootstrap', 'CSS'],
     live: '',
-    code: 'https://github.com/fsanagithub/zerodha-clone',
+    code: 'https://github.com/fsanagithub/Zerodha_Clone',
   },
   {
     name: 'Custom GPT for SZABIST',
